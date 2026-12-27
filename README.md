@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="docs/screenshots/00-logo-bel-travel.jpg" alt="BEL Travel" width="620" />
 
 # BEL Travel
 
@@ -15,30 +14,9 @@
 ![AI](https://img.shields.io/badge/IA-Groq_·_Llama_3.1_8B-FF6B35)
 ![Langues](https://img.shields.io/badge/Langues-FR_·_EN_·_AR-8E44AD)
 
-**Réalisé par :** Ahmed Benidar · **Encadré par :** Mme Bouchra Laaziri
+**Réalisé par :** Ahmed Benidar 
 
 </div>
-
----
-
-## Table des matières
-
-1. [Présentation du projet](#1-présentation-du-projet)
-2. [Problématique & objectifs](#2-problématique--objectifs)
-3. [Fonctionnalités](#3-fonctionnalités)
-4. [Captures d'écran](#4-captures-décran)
-5. [Architecture](#5-architecture)
-6. [Modèle de données](#6-modèle-de-données)
-7. [Flux applicatifs clés](#7-flux-applicatifs-clés)
-8. [Sécurité](#8-sécurité)
-9. [Internationalisation](#9-internationalisation)
-10. [Stack technique](#10-stack-technique)
-11. [Organisation du code](#11-organisation-du-code)
-12. [Installation & démarrage](#12-installation--démarrage)
-13. [API REST (principaux points d'entrée)](#13-api-rest-principaux-points-dentrée)
-14. [Méthodologie de travail](#14-méthodologie-de-travail)
-15. [Perspectives d'amélioration](#15-perspectives-damélioration)
-16. [Auteure & remerciements](#16-auteure--remerciements)
 
 ---
 
@@ -750,7 +728,7 @@ Initiation  →  Planning  →  Exécution  →  Test  →  Déploiement
 <div align="center">
 
 **Réalisé par** Ahmed Benidar
-**Encadré par** Mme Bouchra Laaziri
+
 **Filière** Ingénierie Informatique & Réseau — 2025 / 2026
 
 *« BEL Travel démontre le potentiel de l'intelligence artificielle au service du tourisme en ligne. »*

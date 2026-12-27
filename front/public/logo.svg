@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 175" width="480" height="175">
+  <defs>
+    <linearGradient id="globeGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Globe -->
+  <circle cx="95" cy="65" r="54" fill="url(#globeGold)"/>
+  <circle cx="95" cy="65" r="54" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <ellipse cx="95" cy="65" rx="54" ry="15" fill="none" stroke="#d97706" stroke-width="1.6"/>
+  <ellipse cx="95" cy="65" rx="54" ry="30" fill="none" stroke="#d97706" stroke-width="1.2"/>
+  <ellipse cx="95" cy="65" rx="54" ry="44" fill="none" stroke="#d97706" stroke-width="1.2"/>
+  <ellipse cx="95" cy="65" rx="22" ry="54" fill="none" stroke="#d97706" stroke-width="1.6"/>
+  <ellipse cx="95" cy="65" rx="40" ry="54" fill="none" stroke="#d97706" stroke-width="1.2"/>
+
+  <!-- Airplane (dark blue crossing the globe) -->
+  <g fill="#1e40af">
+    <path d="M40 50 L120 50 L132 44 L52 44 Z"/>
+    <path d="M40 80 L120 80 L132 86 L52 86 Z"/>
+    <rect x="26" y="62" width="102" height="6" rx="3"/>
+    <path d="M128 59 L142 65 L128 71 Z"/>
+    <path d="M30 48 L44 62 L30 66 Z"/>
+  </g>
+
+  <!-- BEL / TRAVEL -->
+  <text x="165" y="66" font-family="Arial, 'Segoe UI', sans-serif" font-size="56" font-weight="800" fill="#1e40af" letter-spacing="2">BEL</text>
+  <text x="165" y="114" font-family="Arial, 'Segoe UI', sans-serif" font-size="42" font-weight="800" fill="#f59e0b" letter-spacing="9">TRAVEL</text>
+
+  <!-- AGENCE DE VOYAGE -->
+  <line x1="20" y1="154" x2="104" y2="154" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="240" y="162" text-anchor="middle" font-family="Arial, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#1e40af" letter-spacing="4">AGENCE DE VOYAGE</text>
+  <line x1="376" y1="154" x2="460" y2="154" stroke="#f59e0b" stroke-width="2.5"/>
+</svg>

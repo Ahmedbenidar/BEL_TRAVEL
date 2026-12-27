@@ -1,0 +1,23 @@
+﻿@startuml
+!theme vibrant
+skinparam backgroundColor #FEFEFE
+title Diagramme de Séquence — Chatbot IA
+
+actor Utilisateur as U
+participant "Système\nBEL Voyage" as SYS
+participant "Groq IA\n(Llama 3.1)" as GROQ
+
+U -> SYS : Ouvre le chatbot 💬
+SYS --> U : "Bonjour ! Je suis l'assistant BEL Voyage..."
+
+U -> SYS : "Je cherche un voyage en Afrique pour 1500 MAD"
+SYS -> GROQ : Envoie la question + contexte
+GROQ --> SYS : Suggestion de voyages correspondants
+
+alt Voyage correspondant trouvé
+  SYS --> U : Carte du voyage + bouton "Réserver"
+else Pas de correspondance exacte
+  SYS --> U : Réponse textuelle de l'assistant
+end
+
+@enduml

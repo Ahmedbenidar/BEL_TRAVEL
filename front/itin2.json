@@ -1,0 +1,7 @@
+﻿[
+  {"jour":1,"titre":"Arrivée au Caire","description":"Accueil à l'aéroport, transfert hôtel 5★, soirée libre","lieuDepart":"Marrakech","lieuArrivee":"Le Caire"},
+  {"jour":2,"titre":"Pyramides de Gizeh","description":"Visite des pyramides, Sphinx, musée du Caire","lieuDepart":"Le Caire","lieuArrivee":"Gizeh"},
+  {"jour":3,"titre":"Croisière sur le Nil","description":"Embarquement à Louxor, visite des temples de Karnak","lieuDepart":"Le Caire","lieuArrivee":"Louxor"},
+  {"jour":4,"titre":"Vallée des Rois","description":"Tombeaux des pharaons, temple d'Hatchepsout","lieuDepart":"Louxor","lieuArrivee":"Louxor"},
+  {"jour":5,"titre":"Navigation vers Assouan","description":"Journée de navigation, paysages du Nil","lieuDepart":"Louxor","lieuArrivee":"Assouan"}
+]
